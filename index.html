@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Sistema de pedidos</h1>
+
+    <div>
+      <!-- preço -->
+      <label>
+        Preço do item
+        <input type="number" id="preco" />
+      </label>
+      <!-- quantidade -->
+      <label>
+        Quantidade:
+        <input type="numer" id="quantidade" />
+      </label>
+      <!-- distancia -->
+      <label>
+        Distância (km):
+        <input type="number" id="distancia" />
+      </label>
+      <!-- desconto -->
+      <label>
+        Desconto (%):
+        <input type="number" id="desconto" />
+      </label>
+    </div>
+    <br />
+    <br />
+    <button id="btn" onclick="calcularPedido()">Calcular Pedido</button>
+    <br />
+    <br />
+    <div id="resultado"></div>
+    <script src="script.js"></script>
+  </body>
+</html>
